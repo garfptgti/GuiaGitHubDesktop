@@ -1,0 +1,1 @@
+Publicar no remoto com regularidade
